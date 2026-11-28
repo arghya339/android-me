@@ -79,10 +79,9 @@ Thanox|VIP|[</>](https://github.com/NKR00711/xVIPHook)|[⤓](https://github.com/
 
 - [Chromium](https://github.com/chromium/chromium): [Latest Chromium download](https://github.com/arghya339/crdl)
 
-- [BareBrowser](https://github.com/BareBrowser/bare-browser): A De-Googled Chromium Browser.
-- [Titanium](https://github.com/jqssun/android-titanium-browser): Private and secure Android browser with support for browser extensions.
+- [Bare Browser](https://github.com/BareBrowser/bare-browser): A De-Googled Chromium Browser.
 
-- [Cromite](https://github.com/uazo/cromite/releases): A [Bromite](https://github.com/bromite/bromite) fork with ad blocking and privacy enhancements; take back your browser!
+- [Titanium](https://github.com/jqssun/android-titanium-browser): Private and secure Android browser with support for browser extensions.
 
 - [Vivaldi Browser](https://play.google.com/store/apps/details?id=com.vivaldi.browser): A fast, private web browser that support extensions.
 
@@ -90,14 +89,15 @@ Thanox|VIP|[</>](https://github.com/NKR00711/xVIPHook)|[⤓](https://github.com/
 
 - [Yandex Browser](https://play.google.com/store/apps/details?id=com.yandex.browser) + [User-Agent Switcher and Manager](https://chromewebstore.google.com/detail/user-agent-switcher-and-m/bhchdcejhohfmigjafbampogmaanbfkg) + [uBlock Origin development build](https://chromewebstore.google.com/detail/ublock-origin-development/cgbcahbpdhpcegmbfconppldiemgcoii) / [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) / [AdGuard AdBlocker (Beta)](https://chromewebstore.google.com/detail/adguard-adblocker-beta/apjcbfpjihpedihablmalmbbhjpklbdf) / [AdBlocker Ultimate](https://chromewebstore.google.com/detail/adblocker-ultimate/ohahllgiabjaoigichmmfljhkcfikeof)
 
-- [Samsung Internet
-Browser](https://play.google.com/store/apps/details?id=com.sec.android.app.sbrowser): The secure, private and optimized mobile web browser from Samsung. + [AdGuard](https://play.google.com/store/apps/details?id=com.adguard.android.contentblocker):  Block All Online Ads in Samsung Internet and Yandex Browser.
+- [Samsung Internet Browser](https://play.google.com/store/apps/details?id=com.sec.android.app.sbrowser): The secure, private and optimized mobile web browser from Samsung. + [AdGuard](https://play.google.com/store/apps/details?id=com.adguard.android.contentblocker):  Block All Online Ads in Samsung Internet and Yandex Browser.
+
+- [Brave Browser](https://play.google.com/store/apps/details?id=com.brave.browser): Browser built with [BAT](https://github.com/brave-intl/basic-attention-token-crowdsale) based on [Ethereum](https://github.com/ethereum) cryptocurrencies network, built in [AdBlocker](https://github.com/brave/adblock-rust) & [Tor](https://play.google.com/store/apps/details?id=org.torproject.vpn), [~~support Chrome Extensions~~](https://github.com/brave/brave-browser/issues/4493) by [brave-core](https://github.com/brave/brave-core), better than [Chrome](https://play.google.com/store/apps/details?id=com.android.chrome).
+
+- [Cromite](https://github.com/uazo/cromite/releases): A [Bromite](https://github.com/bromite/bromite) fork with ad blocking and privacy enhancements; take back your browser!
 
 - [Ultimatum](https://github.com/gonzazoid/Ultimatum/releases): A Chromium fork with webextensions support on Android.
 
 - [Kiwi Browser](https://github.com/kiwibrowser/src.next): A fast browser for Android with extensions support.
-
-- [Brave Browser](https://play.google.com/store/apps/details?id=com.brave.browser): Browser built with [BAT](https://github.com/brave-intl/basic-attention-token-crowdsale) based on [Ethereum](https://github.com/ethereum) cryptocurrencies network, built in [AdBlocker](https://github.com/brave/adblock-rust) & [Tor](https://play.google.com/store/apps/details?id=org.torproject.vpn), [~~support Chrome Extensions~~](https://github.com/brave/brave-browser/issues/4493) by [brave-core](https://github.com/brave/brave-core), better than [Chrome](https://play.google.com/store/apps/details?id=com.android.chrome).
 
 - [DuckDuckGo](https://github.com/duckduckgo/Android): Protects your data. Private search, browser, optional AI, ad blocking, and VPN.
 
@@ -169,7 +169,7 @@ Browser](https://play.google.com/store/apps/details?id=com.sec.android.app.sbrow
 
 - [GitHub_v1.250.1](https://www.apkmirror.com/apk/github/github-2/github-1-250-1-release/github-1-250-1-android-apk-download/): GitHub Mobile w/o Microslop Slopilot on Navigation bar.
 - [OctoDroid](https://github.com/slapperwan/gh4a/releases/latest): Github client for Android.
-- [LabNex](https://github.com/labnex/LabNex/releases): LabNex is an open-source Android app designed for managing GitLab projects.
+- [LabNex](https://codeberg.org/labnex/LabNex/releases/latest): LabNex is an open-source Android app designed for managing GitLab projects.
 - [GitNex](https://codeberg.org/gitnex/GitNex/releases/latest): Android Client for [Codeberg](https://codeberg.org/explore/repos?q=&only_show_relevant=true&sort=moststars).
 
 - [Shizuku](https://github.com/RikkaApps/Shizuku/releases/latest): Open-source app for serving multiple apps that require root/adb.
@@ -187,6 +187,7 @@ Browser](https://play.google.com/store/apps/details?id=com.sec.android.app.sbrow
 ## Education
 
 - [GeeksforGeeks](https://play.google.com/store/apps/details?id=free.programming.programming): Learn To Code.
+- [W3Schools](https://play.google.com/store/apps/details?id=com.w3schools.app.prod): Learn to Code.
 
 ## Entertainment
 
@@ -206,6 +207,7 @@ Browser](https://play.google.com/store/apps/details?id=com.sec.android.app.sbrow
 Sudoku Puzzle.
 - [SudokuYou](https://github.com/Galaxy-rio/SudokuYou/releases/latest): A free and open-source Android Sudoku app.
 - [Ludo King](https://play.google.com/store/apps/details?id=com.ludo.king): A board game played between friends and family.
+- [Ludo](https://github.com/sidhant947/Ludo/releases/latest): A clean, ad-free, 100% offline implementation of the classic Indian cross-and-circle board game.
 - [Temple Run 2](https://play.google.com/store/apps/details?id=com.imangi.templerun2): Run, jump, and escape in the ultimate endless jungle adventure game!
 - [Racing in Car 2](https://play.google.com/store/apps/details?id=com.ffgames.racingincar2): 3D endless racing game from car interior view.
 - [Free Fire MAX](https://play.google.com/store/apps/details?id=com.dts.freefiremax): MAX Battle Royale Experience.
@@ -230,7 +232,7 @@ Sudoku Puzzle.
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist/releases/latest): YouTube Music client for Android.
 - [PixelMusic](https://github.com/ianshulyadav/PixelMusic/releases/latest): A premium Material 3 Expressive local and yt music client for Android.
 - [BitChord](https://github.com/kushagrasinghx/BitChord/releases/latest): A modern YouTube music client with clean aesthetics inspired from Apple Music.
-- [Myspoti](https://github.com/kota-zo/myspoti/releases/latest): A android app that wraps Spotify's web player with built-in adblocker.
+- [Orpheon](https://github.com/kota-zo/Orpheon/releases/latest): A android app that wraps Spotify's web player with built-in adblocker.
 - [PixelPlayer](https://github.com/PixelPlayerHQ/PixelPlayer/releases): Privacy-first Android music player built with Material 3 Expressive.
 - [Retro Music](https://github.com/RetroMusicPlayer/RetroMusicPlayer): Material You Design Music player for Android.
 
@@ -279,6 +281,7 @@ Sudoku Puzzle.
 
 ## Productivity
 
+- [ArtCraft Android](https://github.com/artcraft-android): Open Source Android Creativity Tools.
 - [Super Productivity](https://play.google.com/store/apps/details?id=com.superproductivity.superproductivity): Free and open source  advanced todo list app.
 - [Microslop To Do](https://play.google.com/store/apps/details?id=com.microsoft.todos): Capture Tasks & Set Reminders.
 - [Microslop Word](https://play.google.com/store/apps/details?id=com.microsoft.office.word): Edit
@@ -348,9 +351,14 @@ Documents.
 - [PhotoScan](https://play.google.com/store/apps/details?id=com.google.android.apps.photos.scanner): A scanner app from Google Photos that lets you scan and save your favorite printed photos using your phone’s camera.
 - [Google Translate](https://play.google.com/store/apps/details?id=com.google.android.apps.translate): A multilingual neural machine translation service developed by Google.
 - [Translator](https://github.com/DavidVentura/offline-translator/releases/latest): Use Firefox Translation Models for on-device translation on Android.
+- [Microslop Translator](https://play.google.com/store/apps/details?id=com.microsoft.translator): Break language barriers instantly with Microslop Translator.
+- [Yandex Translate](https://play.google.com/store/apps/details?id=ru.yandex.translate): Translate between any pair of the 100 languages online.
 - [GmsCore](https://github.com/microg/GmsCore/releases/latest): Free implementation of Play Services
 - [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest): GmsCore fork for ReVanced/Morphe patched apps.
 - [Universal Patch Manager](https://github.com/Jman-Github/Universal-Patch-Manager/releases): Application for using ReVanced and Morphe all in a single app on Android.
+- [Morphe Manager](https://github.com/MorpheApp/morphe-manager/releases): Morphe app patcher for Android.
+- [ReVanced Manager](https://github.com/ReVanced/revanced-manager/releases): Application to use ReVanced on Android.
+- [Reseam Manager](https://github.com/Reseam/manager/releases/latest): Reseam Manager for Android, Windows and Linux.
 
 - [Activity Launcher](https://github.com/butzist/ActivityLauncher/releases/latest): Launches hidden activities and creates shortcuts for installed apps.
 
@@ -391,6 +399,7 @@ mkdir -p ~/.shortcuts && echo -e "#\!/usr/bin/bash\nbash am start -n com.android
 - [LSPatch](https://github.com/JingMatrix/LSPatch/releases/latest): A non-root Xposed framework extending from LSPosed.
 - [NPatch](https://github.com/7723mod/NPatch/releases/latest): Neo LSPatch Framework.
 - [TeleVip](https://github.com/mustafa1dev/TeleVip-Lsposed): Adds advanced customization features to Telegram clients.
+- [TeleVip Next](https://github.com/doandat943/TeleVip-Next-LSPosed): An Xposed module to enhance the Telegram.
 - [Reddidn't](https://github.com/Xposed-Modules-Repo/com.wizpizz.reddidnt/releases/latest): Reddit Ad Blocker.
 - [xVIPHook](https://github.com/NKR00711/xVIPHook): Unlock VIP for Truecaller, TeraBox, Duolingo, Thanox, AdvancedDownloadManager.
 - [Revenge](https://github.com/revenge-mod/revenge-xposed/releases/latest): Discord Mod.
@@ -401,6 +410,7 @@ mkdir -p ~/.shortcuts && echo -e "#\!/usr/bin/bash\nbash am start -n com.android
 
 ## Shizuku
 
+- [ShizuStore](https://github.com/timschneeb/ShizuStore/releases/latest): App store for Shizuku apps. Based on timschneeb/[awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) list and installs APKs straight from their upstream sources.
 - [Adaptive Theme](https://github.com/xLexip/Adaptive-Theme): Auto-switches system theme between light and dark based on ambient light sensor.
 - [Smart Edge](https://github.com/Imtiaz-Official/Smart-Edge/releases/latest): A highly customizable Android side panel.
 - [Smart Island](https://github.com/agupta07505/SmartIsland/releases/latest): A lightweight, privacy-first Android overlay that shows notifications, media, calls and more around your camera cutout.
@@ -419,6 +429,7 @@ mkdir -p ~/.shortcuts && echo -e "#\!/usr/bin/bash\nbash am start -n com.android
 - [GAMA](https://github.com/palincat/gama/releases/latest): Switch the GPU rendering API (OpenGL / Vulkan).
 - [Network Switch](https://github.com/aunchagaonkar/NetworkSwitch/releases/latest): Modern Android app for network mode switching.
 - [FiveGSwitcher](https://github.com/dadaewq/FiveGSwitcher-Shizuku/releases/latest): 5G Switcher for MIUI / HyperOS.
+- [Pixel IMS](https://github.com/kyujin-cho/pixel-volte-patch/releases): Enable VoLTE on Tensor Pixel devices.
 - [DataSimTile](https://github.com/Mygod/DataSimTile/releases/latest): Quick settings tile to switch the default mobile data SIM.
 - [WiFiList](https://github.com/jaredcat/WiFiList/releases/latest): iew your saved WiFi passwords on Android 11 and later without root!
 - [WiFi Password Manager](https://github.com/Khh-vu/wifi-password-manager/releases/latest): Manage saved WiFi network passwords.
