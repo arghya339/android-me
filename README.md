@@ -313,6 +313,7 @@ Documents.
 
 ## Streaming
 
+- [AirPlay Receiver for Android](https://github.com/jqssun/android-airplay-server): Turns your android device into an AirPlay-compatible display and speaker.
 - [DroidCam](https://play.google.com/store/apps/details?id=com.dev47apps.droidcam): Use your phone as a webcam on your computer over WiFi or USB.
 - [Chrome Remote Desktop](https://play.google.com/store/apps/details?id=com.google.chromeremotedesktop): Securely access your computers from your Android device.
 
