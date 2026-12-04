@@ -24,6 +24,7 @@ RAR|Hide purchase reminder|[</>](https://github.com/ReVanced/revanced-patches/tr
 Strava|Unlock Subscription|[</>](https://gitlab.com/ReVanced/revanced-patches/-/blob/main/patches/src/main/kotlin/app/revanced/patches/strava/subscription/UnlockSubscriptionPatch.kt)|[⤓](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/strava-arm64-v8a-revanced.apk)
 Photomath|Unlock plus|[</>](https://github.com/ReVanced/revanced-patches/tree/main/src/main/kotlin/app/revanced/patches/photomath)|[⤓](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/photomath-revanced.apk)
 PicsArt| Unlock premium|[</>](https://github.com/rushiranpise/morphe-patches/tree/main/patches/src/main/kotlin/app/template/patches/picsart)|[⤓](https://github.com/arghya339/apk-me/releases?q=PicsArt&expanded=true)
+PowerDirector|Unlock Premium|[</>](https://github.com/AWTMODS/AWT-Morphe/tree/dev/patches/src/main/kotlin/com/awt/powerdirector/patches)|[⤓](https://github.com/arghya339/android-me/releases?q=PowerDirector&expanded=true)
 Lightroom|Unlock premium|[</>](https://github.com/ReVanced/revanced-patches/tree/main/src/main/kotlin/app/revanced/patches/lightroom/misc)|[⤓](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/lightroom-revanced.apk)
 Instagram|Hide timeline ads|[</>](https://github.com/crimera/piko/tree/main/patches/src/main/kotlin/app/crimera/patches/instagram)|[⤓](https://github.com/arghya339/apk-me/releases?q=Instagram&expanded=true)
 Facebook Messenger|Hide inbox ads|[</>](https://github.com/ReVanced/revanced-patches/tree/main/src/main/kotlin/app/revanced/patches/messenger)|[⤓](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-revanced.apk)
@@ -264,7 +265,7 @@ Sudoku Puzzle.
 ## Photo & Video
 
 - [GrapheneOS/Camera](https://github.com/GrapheneOS/Camera/releases/latest): Camera app focused on privacy and security.
-- [PowerDirector](https://liteapks.com/powerdirector.html): Movie maker & video editing app with Al effects and green screen.
+- [PowerDirector](https://github.com/arghya339/android-me/releases?q=PowerDirector&expanded=true): Movie maker & video editing app with Al effects and green screen.
 - [PicsArt](https://github.com/arghya339/apk-me/releases?q=PicsArt&expanded=true): Enhance photos with Al, edit videos, use Background Remover & create collages.
 - [Drawpile](https://github.com/drawpile/Drawpile/releases/latest): Drawing app.
 - [Jitsi Meet](https://github.com/jitsi/jitsi-meet): Instant video conferences with your teams of family, friends, and colleagues.
